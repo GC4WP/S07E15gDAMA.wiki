@@ -26,16 +26,18 @@
     + 痛恨中文标题!
     + 痛恨长句!
     + 痛恨不给链接!
-    + 痛恨没有盘苦之白!
+    + 痛恨没有[盘古之白](https://www.chriszheng.science/2015/10/08/Pangu-spacing/)!
+        * [为什么你们就是不能加个空格呢？ - 少数派 - 高品质数字消费指南](https://sspai.com/post/33549)
     + 痛恨邮件没有标题!
     + 痛恨 GB2312 编码!
     + 痛恨 Word 附件!
     + 痛恨 HTML 格式正文!
-    + 痛恨任务描述没有 5W1H !
+    + 痛恨任务描述没有 [5W1H](http://wiki.woodpecker.org.cn/moin/5W1H) !
     + 痛恨...
 - [沟通记要](IMHOtalkAbt)
-- 参考: (`应该从 Tower 回收到 维基的:`)
-    + [向大妈复活提问的技巧](https://tower.im/projects/61627695a74b444aa975a601e50ef6e7/docs/e35c31bcf5e14a379beaf492ba1a7ad8)
-    + [提问指南](https://tower.im/projects/61627695a74b444aa975a601e50ef6e7/docs/be6e11428f8c4898bd9bcdd2afea6b2a)
-    + [禁止事项清单](https://tower.im/projects/61627695a74b444aa975a601e50ef6e7/docs/ddfbe799c03d4558b12dd95eb053fe51)
+- 参考: 
+    + [向大妈复活提问的技巧](How2askDama)
+    + [提问指南](Hb4Ask)
+    + [禁止事项清单](HbNotDoIt)
+    + [如何解开封印 · Yixuan](http://yixuan.li/trivial/2016/04/22/dhamma/)
 
